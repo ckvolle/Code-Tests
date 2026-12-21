@@ -1,1 +1,3 @@
-alert("Hello World")
+'use strict';
+
+alert(4 > 1)
