@@ -1,3 +1,3 @@
 'use strict';
 
-alert(4 > 1)
+alert(4 > 5)
