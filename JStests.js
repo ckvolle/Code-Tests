@@ -1,3 +1,5 @@
 'use strict';
 
-alert(1 > 5)
+let name = prompt('Hello, what is your name?','');
+
+alert(`Hello ${name}, welcome to my website!`);
